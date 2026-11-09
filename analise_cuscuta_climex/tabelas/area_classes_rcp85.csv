@@ -1,0 +1,13 @@
+scenario,class,area_km2,pct
+current,Inadequado,7477919.0,39.9
+current,Marginal,1300952.0,6.9
+current,Adequado,2903649.0,15.5
+current,Ótimo,7048214.0,37.6
+ACCESS1-0,Inadequado,6380683.0,34.1
+ACCESS1-0,Marginal,3359954.0,18.0
+ACCESS1-0,Adequado,2936977.0,15.7
+ACCESS1-0,Ótimo,6035750.0,32.3
+CNRM-CM5,Inadequado,6929759.0,37.0
+CNRM-CM5,Marginal,2060879.0,11.0
+CNRM-CM5,Adequado,3040907.0,16.2
+CNRM-CM5,Ótimo,6681819.0,35.7

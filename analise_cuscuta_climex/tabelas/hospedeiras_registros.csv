@@ -1,0 +1,10 @@
+especie,familia,registro_hospedeira,usageKey,n_gbif_bruto,n_limpo,n_celulas_10min,observacao
+Cuscuta partita,Convolvulaceae,parasita,,128,128,94,ocorrências limpas (01_ocorrencias.py)
+Zornia diphylla,Fabaceae,Caatinga (Cruz Neto et al. 2017),5355258,231,222,148,
+Calliandra fasciculata,Fabaceae,"Campo rupestre, Diamantina-MG",2981954,229,206,56,
+Microlicia martiana,Melastomataceae,"Campo rupestre, Diamantina-MG",3860641,51,43,16,
+Miconia fallax,Melastomataceae,"Campo rupestre, Diamantina-MG",3866448,1142,1100,285,
+Macairea radula,Melastomataceae,"Campo rupestre, Diamantina-MG",3859212,2049,1959,561,
+Piptolepis pilosa,Asteraceae,"Campo rupestre, Diamantina-MG",11858827,15,15,1,< 15 células: não modelada
+Lycopodiella alopecuroides,Lycopodiaceae,"Campo rupestre, Diamantina-MG",2688363,796,741,366,
+Melinis minutiflora,Poaceae,"Campo rupestre, Diamantina-MG",2702503,1439,1406,479,exótica invasora (origem africana)

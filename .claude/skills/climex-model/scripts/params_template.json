@@ -1,0 +1,25 @@
+{
+  "_comment": "Template CLIMEX species parameter file. Fields map 1:1 to ClimexParams in climex_engine.py. Fill in from literature (thermal tolerance/germination studies), from a related/congeneric species template, or fit iteratively against known occurrence records with fit_params.py.",
+
+  "DV0": 10.0, "DV1": 20.0, "DV2": 30.0, "DV3": 35.0, "PDD": 0.0,
+
+  "SM0": 0.1, "SM1": 0.3, "SM2": 0.8, "SM3": 1.5,
+  "Smax": 100.0, "evap_coef": 0.8,
+
+  "use_radiation": false, "RV0": 5.0, "RV1": 10.0, "RV2": 25.0, "RV3": 35.0,
+  "use_light": false, "LT0": 12.0, "LT1": 8.0,
+  "use_diapause": false, "DPD0": 0.0, "DPT0": 10.0, "DPT1": 15.0, "DPD": 0.0, "DPSW": 0,
+
+  "cold_stress_mode": "auto", "DVCS": null, "DTCS": 20.0, "DHCS": 0.0, "TTCS": 0.0, "THCS": 0.0,
+  "TTCSA": 0.0, "THCSA": 0.0,
+
+  "heat_stress_mode": "auto", "DVHS": null, "DTHS": 0.0, "DHHS": 0.0, "TTHS": 40.0, "THHS": 0.1,
+
+  "SMDS": 0.0, "HDS": 0.0,
+  "SMWS": 2.0, "HWS": 0.0,
+
+  "DTCD": 0.0, "MTCD": 0.0, "PCD": 0.0,
+  "TTHD": 0.0, "MTHD": 0.0, "PHD": 0.0,
+  "DTCW": 0.0, "MTCW": 0.0, "PCW": 0.0,
+  "TTHW": 0.0, "MTHW": 0.0, "PHW": 0.0
+}

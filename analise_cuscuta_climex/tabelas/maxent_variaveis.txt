@@ -1,0 +1,1 @@
+Variáveis bioclimáticas usadas (|r| < 0,7): BIO1, BIO12, BIO4, BIO15, BIO2, BIO18

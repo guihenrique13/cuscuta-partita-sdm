@@ -1,0 +1,13 @@
+ssp,gcm,pct_area_mess_neg,pct_ens_suit_mess_neg,var_mais_dissimilar,pct_var_mais_dissimilar
+ssp245,ACCESS-CM2,28.94,33.83,BIO1,97.0
+ssp245,EC-Earth3-Veg,5.66,12.45,BIO1,93.1
+ssp245,IPSL-CM6A-LR,14.71,19.82,BIO1,90.1
+ssp245,MIROC6,5.19,12.06,BIO1,78.7
+ssp245,MPI-ESM1-2-HR,1.57,4.67,BIO1,87.8
+ssp585,ACCESS-CM2,41.41,51.37,BIO1,96.7
+ssp585,EC-Earth3-Veg,17.66,30.26,BIO1,95.7
+ssp585,IPSL-CM6A-LR,30.81,40.39,BIO1,94.3
+ssp585,MIROC6,12.44,27.08,BIO1,89.1
+ssp585,MPI-ESM1-2-HR,9.63,16.91,BIO1,89.0
+ssp245,≥3 de 5 GCMs,6.74,,,
+ssp585,≥3 de 5 GCMs,18.86,,,

@@ -1,0 +1,14 @@
+ssp,gcm,pct_area_acima_limiar
+current,CliMond 1981-2010,15.1
+ssp245,ACCESS-CM2,20.76
+ssp245,EC-Earth3-Veg,23.39
+ssp245,IPSL-CM6A-LR,21.15
+ssp245,MIROC6,16.38
+ssp245,MPI-ESM1-2-HR,17.89
+ssp245,consenso (média 5 GCMs),20.13
+ssp585,ACCESS-CM2,24.85
+ssp585,EC-Earth3-Veg,28.49
+ssp585,IPSL-CM6A-LR,25.41
+ssp585,MIROC6,18.14
+ssp585,MPI-ESM1-2-HR,25.28
+ssp585,consenso (média 5 GCMs),24.52

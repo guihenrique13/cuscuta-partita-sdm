@@ -1,0 +1,41 @@
+# Whitelist: only code, occurrence data and model outputs are versioned.
+# Third-party climate data (CliMond, WorldClim, CRU), software installers,
+# copyrighted PDFs and the manuscript drafts stay local.
+/*
+!/.gitignore
+!/README.md
+
+# CLIMEX engine (imported by the analysis scripts)
+!/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/climex-model/
+/.claude/skills/climex-model/*
+!/.claude/skills/climex-model/scripts/
+
+# Analysis pipeline, data and outputs
+!/analise_cuscuta_climex/
+/analise_cuscuta_climex/artigo/
+/analise_cuscuta_climex/relatorio/
+/analise_cuscuta_climex/article_cuscuta_sdm.md
+/analise_cuscuta_climex/resumo_evento.md
+/analise_cuscuta_climex/_tabelas_versao_128/
+/analise_cuscuta_climex/dados/_versao_anterior_128/
+/analise_cuscuta_climex/figuras/_estilo_antigo/
+*_rascunho.png
+*.npz
+
+# Occurrence sources and processed data (small)
+!/data/
+/data/*
+!/data/processed/
+!/data/external/
+/data/external/*
+!/data/external/gbif/
+!/data/external/other_dbs/
+!/data/external/ne_50m/
+
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,194 @@
+coll,cat,rec,num,year,lat,lon,vlat,coordprec,county,state,country,loc
+HRSN,3856,M. Oliveir; D.P. Souza,6456.0,2016,-8.0225305555516,-39.1717444444444,-8.0225305555516,,Salgueiro,Pernambuco,Brasil,"VPR Queimada Grande, Caatinga arbustivo-arbórea densa. "
+HRSN,42,A.P. Fontana; F.F.S. Silva; E. Anversa; J.J.M. Alves; A.N. da Silva,7931.0,2014,-7.98222199999234,-39.412222,-7.98222199999234,,Serrita,Pernambuco,Brasil,"Flona Negreiros, afloramento rochoso granítico."
+HRSN,5731,L.F. Lima; J.M. dos Santos,1201.0,2018,-8.37989461986191,-37.2523398843778,-8.37989461986191,,Sertânia,Pernambuco,Brasil,Reservatório da comunidade São José
+HRSN,7166,A.P. Fontana; P.R.A. de Souza,10642.0,2019,-8.34715833332935,-38.3345944444444,-8.34715833332935,,Floresta,Pernambuco,Brasil,Serra do Pico
+CEPEC,37002,L. R. Noblick,3621,1985,-12.716667,-40.116667,12S43',,IAÇÚ,Bahia,Brasil,"Faz. Suíbra (Boa Sorte), 18Km a leste da cidade, seguin"
+CEPEC,72895,A. A. Conceição,2542,1996,-11.062222,-42.738333,"11S3'44""",,XIQUE-XIQUE,Bahia,Brasil,Lagoa de Itaparica.
+CEPEC,77953,M. L. Guedes,5207,1997,-13.993056,-42.2075,"13S59'35""",,CAETITÉ,Bahia,Brasil,"São Francisco, caminho para Lagoa real."
+CEPEC,73355,M. M. Arbo,7500,1983,-11.016667,-42.716667,11S1',,MARACAJÚ,Bahia,Brasil,"20Km ao S da cidade, caminho p/ Sto. Inacio."
+RN,9042,"Medeiros, J. V. A.; Medeiros, O. M.",515,2024,-6.7063889,-37.0011111,6º42'23''S,,Ouro Branco,Rio Grande do Norte,Brasil,Serra Formosa.
+MAC,71551,M.Oliveira; S.N.Luz,3872,2009,-8.744722,-38.339722,-8.744722,,Petrolândia,Pernambuco,Brasil,"Projeto de Transposição do São Francisco., Próximo ao B"
+ALCB,035695,"Guedes, ML; Bautista, HP; Giulietti, AM; Hind, DJN; Smith, S; Harley, RM; Silva, EM da",PCD3074,1996,-11.0175,-42.763333,-11.0175,,Xique-Xique,Bahia,Brasil,"Irecê, Margem da lagoa de Itaparica"
+ALCB,035696,"Guedes, ML; Stannard, B; Passos Júnior, LA; Saar, E",5207,1997,-13.993056,-42.2075,-13.993056,,Caetité,Bahia,Brasil,"Serra Geral, São Francisco caminho para Lagoa Real"
+ALCB,93253,"Guedes, ML; Gomes, FS; Melo, E; et al.",16811,2009,-14.463889,-42.513056,-14.463889,,Licínio de Almeida,Bahia,Brasil,"Serra Geral, fazenda São Domingos. Jurema. P04"
+MO,2222003,J. S. Blanchet,3047,1845,,,,,,,Brazil,
+UFP,76863,"Buril, MT; Oliveira, M; Diniz, R",325,2009,-8.933333,-39.183333,-8.933333,,Salgueiro,Pernambuco,Brasil,Subestação Negreiros
+UFP,43594,"Oliveira, M; Galileu, A",2301,2006,-3.686506,-40.350047,0,74088,Sobral,Ceará,Brasil,"Sítio Novos, Caatinga, vegetação arbustivo-arbórea espa"
+UFP,46249,"Oliveira, M; Cavalcanti, A; Pessoa, L",2826,2007,-9.338486,-38.255036,0,52266,Glória,Bahia,Brasil,"Complexo Itaparica, Caatinga arbustivo-arbórea espaçada"
+CEPEC,95180,R. M. Harley,54297,2001,-9.55,-38.016667,9S33',,CANINDÉ DO SÃO FRANCISCO,Sergipe,Brasil,"Fazenda Xingó, perto de Xingozinho, 3 Km da divisa com "
+CEPEC,107718,M. S. de Castro,,2002,-9.942778,-38.988056,"9S56'34""",,CANUDOS,Bahia,Brasil,Reserva Biológica de Canudos - Biodiversitas.
+UESC,14236,"Paixão, J.L.,",1588,2009,-14.069894,-42.47535,,62259,Caetite,Bahia,Brasil,
+HVASF,3788,Marcondes Oliveira,3872,2009,-8.744722,-38.339722,-8.744722,,Floresta,Pernambuco,Brasil,"Projeto de Transposição do São Francisco, Próximo ao Ba"
+HVASF,4018,J.A. Siqueira Filho,2013,2009,-8.144166,-39.596666,-8.144166,,Parnamirim,Pernambuco,Brasil,Sítio Olho D'água.
+HVASF,11427,F.F.S. Silva,251,2011,-8.102194,-39.204277,-8.102194,,Salgueiro,Pernambuco,Brasil,Reservatório Negreiros
+HVASF,25109,L.F.C. Oliveira-Filho,69,2023,-9.336891,-40.693763,-9.336891,,Petrolina,Pernambuco,Brasil,"PE 647, Km 22, PISNC N - 4, Zona Rural, Instituto Feder"
+PEUFR,52682,J.A. Siqueira-Filho,2013,2009,-39.596667,-8.144167,"39°35'48""S",,Parnamirim,Pernambuco,Brasil,Sítio Olho D'Água
+F-Seedplants,V0440823F,C. Allen,267,1924,9.0,-73.9667,,,,Cesar,Colombia,Cesar
+F-Seedplants,V0440824F,C. Vargas C.,2555,1934,-16.7261,-64.435,,,,,Bolivia,Bolivia
+F-Seedplants,V0440825F,A. Krapovickas & A. Schinini,31323,1977,-16.7261,-64.435,,,,,Bolivia,Bolivia
+F-Seedplants,V0440826F,A. Krapovickas & A. Schinini,31255,1977,-16.7261,-64.435,,,,,Bolivia,Bolivia
+K,K001778668,"André, É.",3566,,,,,,,,CO,[Rio Chote]
+K,55223.000,"Lewis, G.P.; et al.",842,1981,,,,,,,BR,Bahia
+K,K000945729,"Arbo, M.M.; Jardim, J.G.; Ferrucci, M.S.; Sant´Ana, S.C.",7500,1997,-11.016667,-42.716667,,,Gentio do Ouro,Bahia,BR,"20km S de Xique-Xique, camino a Santo Inácio."
+K,K000945731,"Harley, R.M.; Mayo, S.J.; Storr, R.M.; Santos, T.S.; Pinheiro, R.S.",20024,1977,-13.516667,-41.616667,,,Jussiape,Bahia,BR,Serra do Rio de Contas. Ca. 0.5 km. SW of Jussiape by t
+K,K001723805,"Allen, C.",30,1924,,,,,,,CO,"Near Lake Sapatoza, Magdalena Valley; Chiriguana"
+K,K001723806,"Dawe, M.T.",s.n.,,,,,,,,CO,Very common in the sabanas of Goajira.
+NL-Botany,L.2730287,Ule EHG,"Ule, EHG 7149",1906,,,,,,,Brazil,Toboleiro bei Remanso.* Estado de Bahia.
+NL-Botany,U.1220206,Harley RM; et al.,"Harley, RM; et al. 20024",1977,-13.51667,-41.61667,,,,,Brazil,ESADO DA BAHIA. SERRA DO RIO DE CONTAS. Ca. 0.5 km SW o
+HST,7799,L.P.Félix; et M.F.O.Pires,8178,1998,-5.038458,-42.46034,,25026,Altos,Piauí,Brasil,
+W,0062167,REFLORA provisional entry,,,,,,,,,BR,
+W,1889-0011151,REFLORA provisional entry,,,,,,,,,BR,
+Convolvulaceae_BR,,"Staples, G; Buril, MT; Delgado Junior, GC; G.C.; Nepomuceno, SC",1644,2015,-12.520833,-40.141667,-12.520833,,Itaberaba Mcpio.,Bahia,Brazil,"BR-242 roadside, roadside, no precise locality."
+ALCB,66367,"Castro, MS de; Pigozzo, CM",s/n,2002,-9.942778,-38.988056,-9.942778,,Canudos,Bahia,Brasil,"Nordeste, Reserva Biológica de Canudos - Biodiversitas"
+HUEFS,2363,"Pinto, G.C.P.",2052,1959,-12.670447,-39.102268,,12128,Cruz das Almas,Bahia,Brasil,
+HUEFS,4395,"Noblick, L.R.",3621,1985,-12.716667,-40.116667,12Â°43'S,,Iaçu,Bahia,Brasil,
+HUEFS,23742,"Guedes, M.L.S.",PCD3074,1996,-11.016667,-42.75,11Â°1'S,,Xique-Xique,Bahia,Brasil,
+HUEFS,26183,"Conceição, A.A.",PCD2542,1996,-11.062222,-42.738333,11Â°3'44''S,,Xique-Xique,Bahia,Brasil,Lagoa de Itaparica.
+HUEFS,28360,"Guedes, M.L.S.",PCD5207,1997,-13.993056,-42.2075,13Â°59'35''S,,Caetité,Bahia,Brasil,São Francisco caminho para Lagoa Real.
+HUEFS,60864,"Queiroz, L.P.de",7154,2002,-9.920833,-39.031944,9Â°55'15''S,,Canudos,Bahia,Brasil,ca. 10 Km de Canudos na estrada para Uauá.
+HUEFS,70770,"Queiroz, L.P.de",7715,2003,-11.471667,-41.369722,11Â°28'18''S,,Morro do Chapéu,Bahia,Brasil,Cerca de km 32 W de Morro do Chapéu na estrada para Ire
+HUEFS,93728,"Melo, E.",3776,2005,-12.518889,-39.949444,12Â°31'8''S,,Itaberaba,Bahia,Brasil,"Lagoa de Lamnaceae, nº 09."
+HUEFS,100669,"Carneiro-Torres, D.S.",507,2005,-9.915,-39.058611,9Â°54'54''S,,Canudos,Bahia,Brasil,"Sentido Bendengó, estrada de chão."
+HUEFS,134847,"Melo, E.",5486,2008,-12.948056,-39.699722,12Â°56'53''S,,Amargosa,Bahia,Brasil,Amargosa.
+HUEFS,159126,"Paixão, J.L.",1588,2009,-13.840833,-42.2725,13Â°50'27''S,,Caetité,Bahia,Brasil,Coleta arredores da área de preservação da industria Nu
+HUEFS,161437,"Guedes, M.L.S.",16811,2009,-14.463889,-42.513056,14Â°27'50''S,,Lícinio de Almeida,Bahia,Brasil,"Serra Geral Lícinio de Almeida, Fazenda São Domingos. P"
+HUEFS,178855,"Miranda, A.M.",6263,2011,-5.890965,-38.622258,,45676,Jaguaribe,Ceará,Brasil,Maciço do Pereiro.
+B,B 10 0239954,"Pilger,R.",369,,,,,,,,BR,Brazil: Leg.: R. Pilger 369.
+B,B 10 0239953,"Pilger,R.",369,,,,,,,,BR,Brazil: Leg.: R. Pilger 369.
+K,K000945726,"Eiten, G.; Eiten, L.T.",10752,1970,-7.383333,-45.066667,,,Loreto,Maranhão,BR,'Ilha de Balsas' region between the Balsas & Parnaíba R
+HU-Herb,GH 01184079,O. B. Horton,,1939,,,,,,Piura,Peru,[data not captured]
+K,K000945730,"Arrais, M.G.; Harley, R.M.; Giulietti, A.M.; Longhi-Wagner, H.M.; Stannard, B.L.; Lewis, G.P.",6737,1984,,,,,,,BR,73km da cidade de Montes Claros. Margem da estrada BR26
+JPB,53738,"Félix, LP",,1996,-14.204063,-41.665622,0,48294,Brumado,Bahia,Brasil,Margem da estrada para Livramento.
+JPB,31553,"Barbosa, MR; Thomas, WW",,2003,-6.506667,-35.663056,-6.506667,,Tacima,Paraíba,Brasil,"Estrada que liga Campo de Santana (Tacima) a Araruna, c"
+SPF,36323,"Lewis, GP",CFCR6723,1984,0.0,0.0,0,,,Bahia,Brasil,
+IAN,80174,"Andrade-Lima, D de",237,1949,,,,,,Ceará,Brasil,Margem da estrada de Icó a Guarani.
+HbVirtFlBras,,?,s.n.,,0.0,0.0,0,,,,?,"Extra Brasiliam per Boliviam, Venezuelam in suffruticib"
+HbVirtFlBras,,"Gardner, G",2689,,0.0,0.0,0,,,Piauí,Brazil,
+UEC,4032,"Shepherd, GJ; Kinoshita, LS; Andrade, JB; Taroda, N",4423,1977,0.0,0.0,0,,,Minas Gerais,Brazil,"Entre Itaobim e Jequitinhonha, km 4."
+SPF,87300,"Martens, LA",311,1990,-20.083333,-44.0,-20.083333,,Nova Lima,Minas Gerais,Brasil,
+F-Seedplants,V0440821F,O. L. Haught,2244,1938,3.8811,-72.8667,,,,,Colombia,Colombia
+HB,31848,"E.P. Heringer,",9583,1964,-17.598518,-44.731204,,61364,Várzea da Palma,Minas Gerais,Brasil,Rio das Velha.
+HB,32687,"E.P. Heringer,",9583,1964,-17.598518,-44.731204,,61364,Várzea da Palma,Minas Gerais,Brasil,"Rio das Velhas, planta encontrada nos reinos da igreja."
+HB,44819,"A.P. Duarte,",10344,1967,,,,,Vale do Paranã,Goiás,Brasil,Rio dos Macacos.
+IBGE,77481,"Mendes, MRA",22,2007,-4.0883333,-41.7486111,4º5'18''S,,Piracuruca,Piauí,Brasil,Parque Nacional de Sete Cidades. Área 2. Folha: SB-24-V
+IBGE,77497,"Mendes, MRA",88,2007,-4.0883333,-41.7486111,4º5'18''S,,Piracuruca,Piauí,Brasil,Parque Nacional de Sete Cidades. Área II. Folha: SB-24-
+IBGE,77604,"Mendes, MRA; Souza-Buturi, FO; Viana, JL; Barros, JS",204,2007,-4.1313889,-41.7,4º7'53''S,,Brasileira,Piauí,Brasil,Parque Nacional de Sete Cidades. Parque Nacional de Set
+HRB,34751,"PCD; A.A. Conceição, R. Atkinson, E. Woodgyer, B. Stannard",2542,1996,-11.0622222,-42.7383333,11º3'44''S,,Xique-Xique,Bahia,Brasil,Lagoa de Itaparica.
+HRB,35767,"PCD; M.L. Guedes, H.P. Bautista, A.M. Giulietti, N. Hind, S. Smith, R. Harley, E.M. Silva",3074,1996,-11.0175,-42.7633333,11º1'3''S,,Xique-Xique,Bahia,Brasil,Margem da lagoa de Itaparica. Folha Cartográfica SC-23-
+HRB,36912,"PCD; M.L. Guedes, B. Stannard, L. Passos, E. Saar",5207,1997,-13.9930555,-42.2075,13º59'35''S,,Caetité,Bahia,Brasil,"São Francisco, caminho para Lagoa Real. Folha Cartográf"
+HUEFS,281176,"Lima, C.E.O.",183,2024,-12.735556,-40.205278,12Â°44'8''S,,Itaberaba,Bahia,Brasil,"Fazenda Londrina, à margem esquerda do Rio Iaçu."
+EAC,68128,"Rabelo, S.T.",,2025,-2.789031,-40.510983,-2.789031,,Jijoca de Jericoacoara,Ceará,Brasil,Parque Nacional (PARNA) de Jericoacoara
+NY,568442,M. M. Arbo,7500,1997,-11.02,-42.72,,,Xique-Xique Mun.,Bahia,Brazil,"20 km S of Xique-Xique, camino a Santo Inácio"
+CGMS,73942,A. Pott; V.J. Pott & J. dos S.V. da Silva,7924,1998,-19.9522222,-56.2033333,19º57'8''S,,Miranda,Mato Grosso do Sul,Brasil,"Estância Caiman, Sub-Regiao De Miranda, Pantanal."
+CGMS,73943,A. Pott; V.J. Pott & N.C. Bueno,4749,1989,-19.009605,-57.653785,,305791,Corumbá,Mato Grosso do Sul,Brasil,"Estrada Inacabada A Forte Coimbra, A 2.5 Km Da Br 262,L"
+CGMS,28713,S.A. Cunha,349,2009,-20.484057,-55.807391,,80938,Anastácio,Mato Grosso do Sul,Brasil,Assentamento Monjolinho. Lote 96.
+K,K000945728,"Guedes, M.L.; Stannard, B.L.; Pasos, L.; Saar, E.",5207,1997,-13.993055,-42.2075,,,Lagoa Real,Bahia,BR,São Francisco caminho para Lagoa Real.
+K,K000945727,"Hatschbach, G.; Hatschbach, M.; Barbosa, E.",56532,1992,,,,,Urandi,,BR,"Rod. BR-122, próximo a divisa com Ouro Branco."
+K,K000945735,Gardner,2684bis,1839,,,,,Paranaguá,,BR,
+K,K000945734,Gardner,s.n.,,,,,,,,BR,Piauhy.
+MO-Duplicates,100424628,Hugh A. Weddell,3483,,,,,,Chiquitos,Santa Cruz,Bolivia,
+MO,2830396,George Gardner,s.n.,1836,,,,,,Piauí,Brazil,
+MO,2829926,Hugh A. Weddell,3611,1845,,,,,Cordillera,Santa Cruz,Bolivia,Gutierrez.
+MO,2829968,H. Karsten,195,,,,,,,,Venezuela,Perija near Maracaibo.
+UFP,100340,"Ibiapino, A",s.n.,2023,-7.015028,-42.134139,-7.015028,,Oeiras,Piaui,Brasil,"Crescendo nos quintais das casas do bairro Buringa, pró"
+SP,360411,"Conceição, AA; et al.",PCD2542,1996,-11.062222,-42.738333,-11.062222,,Xique-Xique,Bahia,Brasil,Lagoa de Itaparica
+HURB,25522,"Costa, G.; Campos, A.C.M.; Pereira, L. & Rocha, M.",3808,2019,-12.870448,-39.859218,,24914,Milagres,Bahia,Brasil,Serra do Jatobá.
+SP,453858,"Queiroz, RT",927,2006,-6.665971,-37.397528,0,25513,Serra Negra do Norte,Rio Grande do Norte,Brasil,
+SP,349505,"Giulietti, AM; Harley, RM",1684,2000,-13.533333,-41.95,-13.533333,,Caraíbas,Bahia,Brasil,"22 km de Aracatu, na beira da BR-407 perto do entroncam"
+SP,525756,"Lewis, GP; et al.",CFCR6723,1984,-14.204063,-41.665622,0,48294,Brumado,Bahia,Brasil,"margem da estrada Brumado - Livramento, 15 km de Brumad"
+US,US 2281064,Yaymekoilhodekoras,2111,,,,,,,Paraíba,Brazil,"Em regioés rêcas; Estado da Paraíba, Brasil."
+HRSN,1113,J.L. Costa-Lima; L.A. Raimundo; A.N. Silva,1533.0,2014,-8.62324166666071,-38.5647833333333,-8.62324166666071,,Floresta,Pernambuco,Brasil,"Área ca. de 1 Km da rodovia BR-316, entrada a direita s"
+HRSN,112,J.L. Costa-Lima; N.M. Almeida; D.P. Silva,1134.0,2014,-8.55224999999429,-38.0301670000006,-8.55224999999429,,Floresta,Pernambuco,Brasil,"Área de Supressão Vegetal para jazida de solo, ponto 19"
+HRSN,600,J.L. Costa-Lima; R.S. Silva; J.S. Souza,1357.0,2014,-6.34855599999477,-38.319944,-6.34855599999477,,José da Penha,Rio Grande do Norte,Brasil,"Serra do Letreiro, ca. de 3 Km a esqueda da rodovia BR-"
+TEPB,28021,"MENDES, M.R.A.; Viana, J.L; Sousa, R.S",88,2007,-3.928452,-41.709502,,50950,Piracuruca,Piauí,Brasil,área A1 do levantamento fitossociológico. Parque Nacion
+RN,8059,"Medeiros, J. V. A.",338,2023,-7.0613889,-37.2963889,7º3'41''S,,Patos,Paraíba,Brasil,Serrote Espinho Branco.
+IAN,106612,"Magalhães, M.G.",10059,1958,-13.182672,-39.425327,,33983,Lapa,Bahia,Brasil,"Na base do afloramento calcareo, morro da Lapa."
+IAN,94961,"Guedes, T.N.",462,1957,,,,,,Ceará,Brasil,Amanarí.
+Convolvulaceae_BR,,"Staples, G; Buril, MT; Delgado Junior, GC; G.C.; Nepomuceno, SC",1645,2015,-12.520833,-40.141667,-12.520833,,Itaberaba Mcpio.,Bahia,Brazil,"BR-242 roadside, roadside, no precise locality."
+UEC,26998,"Harley, RM; Mayo, SJ; Storr, RM; Santos, TS; Pinheiro, RS",20024,1977,-13.516667,-41.616667,-13.516667,,,Bahia,Brazil,"Serra do Rio de Contas. Ca. 0,5km, SW of Jussiape by th"
+HUEFS,42519,"Giulietti, A.M.",1684,2000,-13.533333,-41.95,13Â°32'S,,Caraíbas,Bahia,Brasil,"22 Km de Aracatu, na beira da BR 407, perto do entronca"
+HUEFS,52999,"Harley, R.M.",54297,2001,-9.563333,-38.0175,9Â°33'48''S,,Canindé do São Francisco,Sergipe,Brasil,"Fazenda Xingó, perto de Xingozinho, 3 Km da divisa com "
+HUEFS,81474,"Nunes, T.S.",1067,2004,-9.758333,-42.298333,9Â°45'30''S,,Campo Alegre de Lourdes,Bahia,Brasil,Estrada para Pilão Arcado ca. 1 km da Ponte do Riacho.
+HUEFS,83179,"Harley, R.M.",54850,2004,-14.418889,-41.464722,14Â°25'8''S,,Aracatu,Bahia,Brasil,"Arredores da cidade, na entrada a BR."
+HUEFS,115538,"França, F.",5565,2006,-11.204444,-41.269444,11Â°12'16''S,,Morro do Chapéu,Bahia,Brasil,Entorno Norte do Parque Estadual de Morro do Chapéu. Fa
+HUEFS,123975,"Gomes, P.",294,2007,-8.05,-38.716667,8Â°3'S,,Mirandiba,Pernambuco,Brasil,
+HUEFS,162691,"Melo, E.",7743,2010,-6.546944,-37.256667,6Â°32'49''S,,Caicó,Rio Grande do Norte,Brasil,Área alagada na beira da estrada.
+HUEFS,200074,"Queiroz, R.T.",927,2006,-6.61,-37.254167,6Â°36'36''S,,Serra Negra do Norte,Rio Grande do Norte,Brasil,"Estação Ecológica do Seridó, campo, trilha da lagoa do "
+HUEFS,220413,"Costa-Lima, J.L.",1134,2014,-8.552222,-38.030278,8Â°33'8''S,,Floresta,Pernambuco,Brasil,"Área de Supressão Vegetal para jazida de solo, ponto 19"
+IBGE,27831,"Alvarenga, D; Pereira, BAS; Walter, BMT; Oliveira, FCA",766,1991,-14.1577778,-47.5905555,14º9'28''S,,Alto Paraíso de Goiás,Goiás,Brasil,"Fazenda São Bento, margem direita da Rodovia Alto Paraí"
+HDELTA,7707,"Araújo, L.S.; Lemos, J.R.; Pinho, I.F.",464,2021,,,,,Bom Princípio,Piauí,Brasil,Sítio da Gurita
+HRB,14637,A.C. Sarmento; J.S. Assis,751,1984,-6.0583333,-38.2583333,6º3'30''S,,Pau dos Ferros,Rio Grande do Norte,Brasil,Fazenda Maniçoba. Folha Cartográfica SB-24-Z-A-II. Pont
+HRB,3473,S.B. Silva,171,1981,-12.925,-63.225,12º55'30''S,,Paratinga,Bahia,Brasil,Folha Cartográfica SD-23-X-B. Ponto 479.
+CEPEC,2881,J. P. Lanna,1373,1967,-16.377965,-39.580611,,37422,EUNÁPOLIS,Bahia,Brasil,Sem informação.
+CEPEC,6819,T. S. dos Santos,1586,1971,,,,,,Bahia,Brasil,Sem informação.
+CEPEC,8441,R. S. Pinheiro,1764,1972,-17.039635,-39.531445,,58329,ITAMARAJÚ,Bahia,Brasil,Margem da Rodovia BR-101. Trecho Itamarajú/Teixeira de 
+CEPEC,13377,S. A. Mori,9489,1978,-14.530177,-40.365613,,34170,POÇÕES,Bahia,Brasil,Km 2 a 4 da estrada que liga Poções (BR-116) ao povoado
+CEPEC,45987,A. M. de Carvalho,2715,1989,-14.427953,-41.462287,,42612,ARACATÚ,Bahia,Brasil,Ca. 20Km na Rodovia de Brumado para Vitória da Conquist
+CEPEC,73030,M. L. Guedes,3074,1996,-11.0175,-42.763333,"11S1'3""",,XIQUE-XIQUE,Bahia,Brasil,Margem da Lagoa de Itaparica.
+CEPEC,131498,J. L. da Paixão,1588,2009,-13.840833,-42.2725,"13S50'27""",,CAETITÉ,Bahia,Brasil,Coleta arredores da área de Preservação da Indústria Nu
+CEPEC,19372,R. M. Harley,20024,1988,-13.516667,-41.616667,13S31',,jussiape,Bahia,Brasil,"O.5Km ao SW Jussiape, prox. ao Rio de Contas, Rod. p/ M"
+HVASF,979,M.M. Coelho,13,2008,-9.330797,-40.548733,-9.330797,,Petrolina,Pernambuco,Brasil,"UNIVASF, Fazenda Experimental"
+HVASF,3076,J.G. Carvalho-Sobrinho,1906,2009,-8.049027,-39.176305,-8.049027,,Salgueiro,Pernambuco,Brasil,"Área do PISF, VPR Queimada Grande, Faz. Miguel, entrada"
+HVASF,3750,Marcondes Oliveira,3834,2009,-9.160861,-38.257805,-9.160861,,Jatobá,Pernambuco,Brasil,"Morro de N,S,Aparecida"
+HVASF,5722,M.T. Buril,325,2009,-8.105277,-39.154166,-8.105277,,Salgueiro,Pernambuco,Brasil,Subestação Negreiros
+HVASF,11189,Marcondes Oliveira,5571,2011,-8.100222,-39.204444,-8.100222,,Salgueiro,Pernambuco,Brasil,"Projeto de Transposição do São Francisco, VPR Negreiros"
+HVASF,24314,A.C.C.P. Silva,240,2022,-9.894333,-39.866333,-9.894333,,Jaguarari,Bahia,Brasil,"Fazenda Caraíba, propriedade da Mineração Caraíba S/A, "
+PEUFR,44955,L.M. Pessoa,82,2003,-8.601389,-38.568611,"08°36'05""S",,Floresta,Pernambuco,Brasil,Cantidiano Valgueiro
+UFG,10434,"Rizzo, J.A.; Barbosa, A.",6093,1995,-16.619613,-51.094021,0,22773,Amorinópolis,Goiás,Brasil,Serra dos Caiapós
+HST,5147,L.P.Félix,s.n.,1996,-14.204063,-41.665622,,48294,Brumado,Bahia,Brasil,
+HACAM,2908,"França, D.R.S.F.; França, G.M.; Lucena, M.F.A.; Silva, A.S.",12,2023,-7.0613889,-37.2958333,7º3'41''S,,Patos,Paraíba,Brasil,Serrote Espinho Branco. Abaixo da matinha de Marmeleiro
+HACAM,2909,"Rodrigues, J.S.; Silva, R.L.; Silva, F.G.",7,2015,-7.024861,-37.280305,,27299,Patos,Paraíba,Brasil,Serrote Carioca. Base do serrote; Caatinga arbustiva ar
+HACAM,2914,"Rodrigues, J.S.; Silva, F.G.",12,2015,-7.024861,-37.280305,,27299,Patos,Paraíba,Brasil,Serrote Pedro Augustinho. Base do serrote; Caatinga arb
+HACAM,2915,"França, D.R.S.F.; França, G.M.",15,2023,-7.0630556,-37.3036111,7º3'47''S,,Patos,Paraíba,Brasil,Serrote Espinho Branco. Lado esquerdo da trilha; Caatin
+F-Seedplants,V0440822F,O. L. Haught,4435,1944,3.8811,-72.8667,,,,,Colombia,Colombia
+F-Seedplants,V0440820F,F. Tamayo,294,1937,7.0758,-65.9119,,,,,Venezuela,Venezuela
+HbVirtFlBras,,"Blanchet, JS",3047,,0.0,0.0,0,,,Bahia,Brazil,
+HbVirtFlBras,,"Riedel, L",s.n.,,0.0,0.0,0,,,Mato Grosso,Brazil,in arenosis humidis super Malvaceas pr. Cuuiabá prov. M
+HbVirtFlBras,,"Warming, JEB",s.n.,,0.0,0.0,0,,,Minas Gerais,Brazil,prope Lagoa Santa
+ALCB,35897,"Conceição, AA; Atkins, S; Woodgyer, EM; Stannard, B",PCD2542,1996,-11.062222,-42.738333,-11.062222,,Xique-Xique,Bahia,Brasil,"Irecê, Lagoa de Itaparica"
+CSTR,4210,"D'Angelis, P.",s.n.,,-7.024857,-37.280304,-7.024857,,Patos,Paraíba,Brasil,
+CSTR,6486,"Moreira, AL",01,2016,-7.024857,-37.280304,-7.024857,,Patos,Paraíba,Brasil,"Caatinga arbustiva arborea aberta. Solo arenoso, com af"
+CSTR,6807,"Lopes, R.",121,2016,-7.024857,-37.280304,-7.024857,,Patos,Paraíba,Brasil,
+NY,639201,L. Riedel,846,1827,-15.612755,-56.043867,,,,,Brazil,Pr. Cujabá
+NY,336724,J. S. Blanchet,3047,,,,,,,,Brazil,Brasilia
+NY,568365,R. M. Harley,20024,1977,-13.52,-41.62,,,Jussiape Mun.,Bahia,Brazil,"Ca. 0.5 km SW of Jussiape by the Rio de Contas, on the "
+HU-Herb,GH 01184077,J. Eugenio Leite,1017,1938,,,,,,Ceará,Brazil,[data not captured]
+HU-Herb,GH 01184078,O. L. Haught,4435,1944,,,,,,Magdalena,Colombia,[data not captured]
+K,K000945733,Gardner,2684bis,1841,,,,,,,BR,Piauhy.
+K,K000945732,"Lewis, G.P.; Arraes, M.G.; Harley, R.M.; Giulietti, A.M.; Longhi-Wagner, H.M.; Stannard, B.L.",6723,1984,,,,,,,BR,Margem da estrada Brumado-Livramento. 15km de Brumado.
+NY,582534,J. E. B. Warming,s.n.,,-19.6272,-43.8894,,12338,Lagoa Santa Mun.,Minas Gerais,Brazil,Brasilia: Lagoa Santa
+MAC,57926,A.Santos; M.W.Tavares-Silva; E.Lins; M.C.S.Mota,2,2014,-9.4371,-38.567075,-9.4371,,,,Brasil,
+MAR-Fanerogamas,15021,George Eiten & Liene T. Eiten,,1970,-7.383333,-45.066667,7º23'S,,Lôreto,Maranhão,Brasil,"""Ilha de Balsas"", region bet-ween the Balsas & Parnaíba"
+MO,2459163,George Gardner,2684,1836,,,,,,Paraná,Brazil,Paranaguá.
+HRB,26211,J.D.C. Arouck Ferreira,442,1988,-9.162371,-40.971166,,118671,Casa Nova,Bahia,Brasil,Caraíba dos Bragas. Folha Cartográfica SC.24-V-C.
+HRB,27518,E.L.P.G. Oliveira,459,1982,-12.527945,-40.307276,,41426,Itaberaba,Bahia,Brasil,"Serra da Monta, pasto Colonião. Folha Cartográfica SD-2"
+MO,2829785,Hugh A. Weddell,2483,1845,,,,,Chiquitos,Santa Cruz,Bolivia,Campos humidos.
+CGMS,75473,"Caroline M. Costa; A. Boaretto, D.B. Silva & F.M. Alves",5,2018,-20.4533333,-55.6061111,20º27'12''S,,Aquidauana,Mato Grosso do Sul,Brasil,"Piraputanga, distrito de Aquidauna, localizado no Morro"
+CGMS,75480,"Caroline M. Costa; A. Boaretto, D.B. Silva & F.M. Alves",14,2018,-20.4533333,-55.6061111,20º27'12''S,,Aquidauana,Mato Grosso do Sul,Brasil,"Piraputanga, distrito de Aquidauna, localizado no Morro"
+CGMS,34017,M. Rocha; C.C.S. Júnior; L.C.S. Magalhães,134,2011,-19.4611111,-57.4216667,19º27'40''S,,Corumbá,Mato Grosso do Sul,Brasil,Próximo a BR-262.
+ALCB,09322,"Pinto, GCP",s/n,1971,-13.579338,-41.811733,0,50838,Rio de Contas,Bahia,Brasil,Chapada Diamantina
+ALCB,023094,"Gouveia, EP de",s/n,1990,-14.204063,-41.665622,0,48294,Brumado,Bahia,Brasil,"Serra Geral, Ituaçu, Fazenda Barreiras"
+ALCB,06947,"Pinto, GCP",s/n,1952,-12.670447,-39.102268,0,12128,Cruz das Almas,Bahia,Brasil,
+ALCB,95803,"Guedes, ML; Gomes, FS; Lisboa, MS",17383,2010,-13.383611,-39.33,-13.383611,,Presidente Tancredo Neves,Bahia,Brasil,"Litoral Sul, Riachão dos Caboclos. Casa de Basília dos "
+ALCB,16494,"Noblick, LR",3621,1985,-12.767669,-40.211999,0,51220,Iaçu,Bahia,Brasil,"Faz. Suíbra (Boa Sorte), 18 km a leste da cidade, segui"
+ALCB,03455,"Costa, AL",s/n,1974,-11.089879,-43.142017,0,107728,Barra,Bahia,Brasil,"Sobre o rio S. João, Fazenda Grande"
+ALCB,03457,"Costa, AL",s/n,1972,-13.030727,-39.60505,0,21889,Amargosa,Bahia,Brasil,"Milagres, entroncamento estrada de Amargosa"
+ALCB,06945,"Pinto, GCP",52-241,1952,-12.670447,-39.102268,0,12128,Cruz das Almas,Bahia,Brasil,
+ALCB,09900a,Grupo Pedra do Cavalo,14,1980,-12.61878,-38.956156,0,27265,Cachoeira,Bahia,Brasil,Barragem de Bananeiras
+ALCB,03456,"Costa, AL",443,1959,-12.971561,-38.511153,0,31349,Salvador,Bahia,Brasil,Jardin Ypiranga
+K,K001778667,"Haught, O.",4435,1944,,,,,,,CO,Riohacha
+K,K001778669,"Allen, C.",267,1924,,,,,,,CO,"Near Lake Saptoza, maydalena valley. Rincon Hondo"
+SPF,21168,"Harley, RM",20024,1977,-13.516667,-41.616667,-13.516667,,,Bahia,Brasil,Serra do Rio de Contas
+HUESB,3274,"Carneiro-Torres, D.S.; F. França, DBCerqueir; A.Godinho.; F. França, DBCerqueir; A.Godinho.",507,2005,-9.5454,-39.331,-9.5454,,Canudos,Bahia,Brasil,"Sentido Bendengó, estrada de chão."
+UFP,76881,"Thomas, WW",15552,2011,-14.458611,-40.119722,-14.458611,,Jequié,Bahia,Brasil,Campus of the State University of Sourthern Bahia
+HURB,22993,"Campos, A.C.M.; Oliveira, A.N. & Leodegario, M.M.",35,2018,-12.870448,-39.859218,,24914,Milagres,Bahia,Brasil,Serra do Jatobá.
+SP,363578,"Pinheiro, RS",1764,1972,-17.039635,-39.531445,0,58329,Itamaraju,Bahia,Brasil,"BR-101, trecho Itamaraju - Teixeira de Freitas"
+SP,366095,"Félix, LP",s.n.,1996,-14.204063,-41.665622,0,48294,Brumado,Bahia,Brasil,
+SP,384934,"Harley, RM; et al.",54297,2001,-9.563333,-38.0175,-9.563333,,Canindé de São Francisco,Sergipe,Brasil,"Fazenda Xingó perto de Xingozinho, 3 km da divisa com a"
+SP,384935,"Queiroz, LP; et al.",7154,2002,-9.920833,-39.031944,-9.920833,,Canudos,Bahia,Brasil,ca. 10 km de Canudos na estrada para Uauá
+SP,405545,"Melo, E; et al.",3776,2005,-12.518889,-39.949444,-12.518889,,Itaberaba,Bahia,Brasil,
+SP,350168,"Noblick, LR",3621,1985,-12.7,-40.116667,-12.7,,Iaçu,Bahia,Brasil,"Faz. Suíbra (Boa Sorte), 18 km E da cidade"
+SP,139383,"Eiten, G; Eiten, LT",3961,1962,-7.383333,-45.066667,-7.383333,,Loreto,Maranhão,Brasil,Ilha de Balsas
+SP,30361,"Hoehne, FC",CRONDON4482,1911,-15.596543,-56.097103,0,90309,Cuiabá,Mato Grosso,Brasil,Coxipó de Ponte
+SP,442990,"Carneiro-Torres, DS; et al.",507,2005,-9.915,-39.058611,-9.915,,Canudos,Bahia,Brasil,Sentido Bendegó

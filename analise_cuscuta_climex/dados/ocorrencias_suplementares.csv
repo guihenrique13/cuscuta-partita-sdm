@@ -1,0 +1,26 @@
+pais,conjunto,lat,lon,locality,source,year,coord_uncertainty_km,georef_method,record_ref
+Brasil,calibracao,-3.928,-41.710,"PARNA Sete Cidades, Piracuruca-PI",speciesLink,2007,1,original,TEPB 28021
+Brasil,calibracao,-12.870,-39.859,"Serra do Jatobá, Milagres-BA",speciesLink,2019,1,original,HURB 25522; HURB 22993
+Brasil,calibracao,-9.338,-38.255,"Complexo Itaparica, Glória-BA",speciesLink,2007,1,original,UFP 46249
+Brasil,calibracao,-12.521,-40.142,"BR-242, Itaberaba-BA",speciesLink,2015,5,original,Staples et al. 1644/1645
+Brasil,calibracao,-12.528,-40.307,"Serra da Monta, Itaberaba-BA",speciesLink,1982,2,original,HRB 27518
+Brasil,calibracao,-20.484,-55.807,"Assentamento Monjolinho, Anastácio-MS",speciesLink,2009,1,original,CGMS 28713
+Brasil,calibracao,-6.058,-38.258,"Fazenda Maniçoba, Pau dos Ferros-RN",speciesLink,1984,2,original,HRB 14637
+Brasil,calibracao,-8.587,-37.238,"Pernambuco (SISBio)",GBIF,2012,1,original,GBIF 6510787882
+Brasil,calibracao,-5.630,-38.530,"Ceará (SISBio)",GBIF,2011,2,original,GBIF 6510810443
+Brasil,calibracao,-14.528,-40.380,"Km 2-4 da estrada Poções-Bom Jesus da Serra, Poções-BA",speciesLink,1978,5,sede_municipal_ajustada,CEPEC 13377
+Brasil,calibracao,-14.073,-41.710,"Estrada Brumado-Livramento, 15 km de Brumado-BA",speciesLink,1984,5,localidade_ao_longo_de_estrada,SP 525756; K
+Brasil,calibracao,-12.600,-38.967,"Barragem de Bananeiras (Pedra do Cavalo), Cachoeira-BA",speciesLink,1980,15,sede_municipal,ALCB 09900a
+Brasil,calibracao,-12.672,-39.105,"Cruz das Almas-BA",speciesLink,1952,12,sede_municipal,ALCB 06945; ALCB 06947; HUEFS 2363
+Brasil,calibracao,-5.064,-42.481,"Altos-PI",speciesLink,1998,25,sede_municipal,HST 7799
+Brasil,calibracao,-17.601,-44.734,"Rio das Velhas, Várzea da Palma-MG",speciesLink,1964,15,sede_municipal,HB 32687; HB 31848
+Brasil,calibracao,-17.286,-39.638,"BR-101, trecho Itamaraju-Teixeira de Freitas-BA",speciesLink,1972,30,localidade_ao_longo_de_estrada,CEPEC 8441; SP 363578
+Brasil,calibracao,-16.621,-51.095,"Serra dos Caiapós, Amorinópolis-GO",speciesLink,1995,25,sede_municipal,UFG 10434
+Brasil,calibracao,-16.552,-41.472,"Entre Itaobim e Jequitinhonha, km 4-MG",speciesLink,1977,5,localidade_ao_longo_de_estrada,UEC 4032
+Brasil,calibracao,-14.768,-42.657,"BR-122, Urandi-BA",speciesLink,1992,15,sede_municipal,K (Hatschbach et al.)
+Brasil,calibracao,-9.633,-42.307,"Tabuleiro perto de Remanso-BA",speciesLink,1906,20,sede_municipal,NL-Botany (Ule)
+Brasil,calibracao,-3.191,-41.643,"Sítio da Gurita, Bom Princípio do Piauí-PI",speciesLink,2021,15,sede_municipal,HDELTA
+Brasil,calibracao,-4.026,-38.868,"Amanari (Maranguape)-CE",speciesLink,1957,10,sede_distrital,IAN (Guedes)
+Colômbia,validacao,11.545,-72.915,"Riohacha, La Guajira",speciesLink,1944,10,sede_municipal,K (Haught)
+Venezuela,validacao,11.693,-70.100,"Península de Paraguaná, El Mataca, 10 km E de Punto Fijo, Falcón",GBIF,1979,10,localidade_descrita,FTG
+Bolívia,validacao,-19.399,-63.515,"Gutiérrez, Cordillera, Santa Cruz",speciesLink,1845,15,sede_municipal,MO (Weddell)

@@ -1,0 +1,6 @@
+ponto,local,municipio,estado,lat,lon,altitude_m,EI,GIa,TI,MI,CS,HS,DS,WS,celula_10min
+P1,Parque Estadual do Biribiri,Diamantina,MG,-18.18333,-43.61889,1080,24.65,28.59,72.43,41.72,0.0,0.0,0.83,13.07,55693
+P2,Parque Estadual do Biribiri,Diamantina,MG,-18.14917,-43.61444,1040,30.58,33.83,83.95,40.99,0.0,0.0,1.17,8.52,56212
+P3,Parque Estadual do Biribiri,Diamantina,MG,-18.19111,-43.60778,990,24.65,28.59,72.43,41.72,0.0,0.0,0.83,13.07,55693
+P4,Parque Estadual do Biribiri,Diamantina,MG,-18.14139,-43.62472,990,30.58,33.83,83.95,40.99,0.0,0.0,1.17,8.52,56212
+P5,Parque Estadual do Biribiri,Diamantina,MG,-18.18703,-43.59931,1200,24.65,28.59,72.43,41.72,0.0,0.0,0.83,13.07,55693

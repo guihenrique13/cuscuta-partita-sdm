@@ -1,0 +1,5 @@
+modelo,conjunto,n_celulas,area_predita_pct,sens_limiar_proprio,auc_area,boyce,tss_limiar_proprio,espec_limiar_proprio,tss_max,limiar_tss_max,sens_area_5,sens_area_10,sens_area_20,sens_area_30,sens_area_40,sens_area_60
+CLIMEX,calibracao,73,60.1,1.0,0.837,0.963,0.419,0.419,0.578,24.06,0.205,0.397,0.699,0.849,0.945,1.0
+CLIMEX,validacao,10,60.1,0.9,0.679,0.321,0.319,0.419,0.478,23.32,0.0,0.2,0.3,0.3,0.8,0.9
+Ensemble,calibracao,73,15.1,1.0,0.994,0.241,0.865,0.865,0.999,0.4087,1.0,1.0,1.0,1.0,1.0,1.0
+Ensemble,validacao,10,15.1,0.4,0.807,0.841,0.265,0.865,0.584,0.0101,0.2,0.4,0.5,0.7,0.9,1.0

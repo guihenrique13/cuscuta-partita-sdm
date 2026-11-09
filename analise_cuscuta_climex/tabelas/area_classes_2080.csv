@@ -1,0 +1,77 @@
+escala,unidade,classe,area_atual_km2,area_2080_km2,variacao_km2,variacao_pct,pct_unidade_atual,pct_unidade_2080
+America do Sul,América do Sul,Inadequado,6905049.34,5540835.15,-1364214.19,-19.76,38.14,30.61
+America do Sul,América do Sul,Marginal,1308165.53,4610216.93,3302051.4,252.42,7.23,25.47
+America do Sul,América do Sul,Adequado,2125987.79,3397417.33,1271429.53,59.8,11.74,18.77
+America do Sul,América do Sul,Ótimo,7764070.69,4554803.95,-3209266.75,-41.33,42.89,25.16
+Brasil,Brasil,Inadequado,880877.57,499719.87,-381157.7,-43.27,10.33,5.86
+Brasil,Brasil,Marginal,871682.77,3060060.94,2188378.16,251.05,10.23,35.9
+Brasil,Brasil,Adequado,1646574.64,2316718.11,670143.47,40.7,19.32,27.18
+Brasil,Brasil,Ótimo,5124670.97,2647307.03,-2477363.94,-48.34,60.12,31.06
+Brasil - regiao,Centro-Oeste,Inadequado,0.0,0.0,0.0,,0.0,0.0
+Brasil - regiao,Centro-Oeste,Marginal,21316.02,470380.0,449063.98,2106.7,1.32,29.14
+Brasil - regiao,Centro-Oeste,Adequado,291699.27,625071.11,333371.84,114.29,18.07,38.72
+Brasil - regiao,Centro-Oeste,Ótimo,1301212.56,518776.74,-782435.82,-60.13,80.61,32.14
+Brasil - regiao,Nordeste,Inadequado,25206.29,111655.07,86448.78,342.97,1.62,7.19
+Brasil - regiao,Nordeste,Marginal,43505.37,383339.56,339834.19,781.13,2.8,24.7
+Brasil - regiao,Nordeste,Adequado,141677.2,457010.3,315333.1,222.57,9.13,29.44
+Brasil - regiao,Nordeste,Ótimo,1341834.93,600218.86,-741616.07,-55.27,86.45,38.67
+Brasil - regiao,Norte,Inadequado,500864.87,367465.2,-133399.67,-26.63,12.97,9.52
+Brasil - regiao,Norte,Marginal,752761.48,2184232.54,1431471.06,190.16,19.5,56.57
+Brasil - regiao,Norte,Adequado,1141631.93,1177363.03,35731.1,3.13,29.57,30.49
+Brasil - regiao,Norte,Ótimo,1465708.73,131906.24,-1333802.49,-91.0,37.96,3.42
+Brasil - regiao,Sudeste,Inadequado,28492.6,0.0,-28492.6,-100.0,3.06,0.0
+Brasil - regiao,Sudeste,Marginal,15857.0,3787.66,-12069.34,-76.11,1.7,0.41
+Brasil - regiao,Sudeste,Adequado,23204.01,30986.28,7782.28,33.54,2.49,3.33
+Brasil - regiao,Sudeste,Ótimo,863102.34,895882.0,32779.67,3.8,92.74,96.26
+Brasil - regiao,Sul,Inadequado,326313.81,20599.6,-305714.21,-93.69,57.68,3.64
+Brasil - regiao,Sul,Marginal,38242.91,18321.18,-19921.73,-52.09,6.76,3.24
+Brasil - regiao,Sul,Adequado,48362.23,26287.39,-22074.84,-45.64,8.55,4.65
+Brasil - regiao,Sul,Ótimo,152812.42,500523.19,347710.78,227.54,27.01,88.47
+Pais,Argentina,Inadequado,2316627.74,2026415.26,-290212.47,-12.53,83.14,72.72
+Pais,Argentina,Marginal,48315.88,51539.96,3224.08,6.67,1.73,1.85
+Pais,Argentina,Adequado,58848.61,75404.83,16556.22,28.13,2.11,2.71
+Pais,Argentina,Ótimo,362773.63,633205.8,270432.17,74.55,13.02,22.72
+Pais,Bolívia,Inadequado,330323.23,273204.42,-57118.81,-17.29,30.26,25.03
+Pais,Bolívia,Marginal,27150.54,318635.93,291485.4,1073.59,2.49,29.19
+Pais,Bolívia,Adequado,31165.68,302884.31,271718.63,871.85,2.86,27.75
+Pais,Bolívia,Ótimo,702813.91,196728.69,-506085.22,-72.01,64.39,18.02
+Pais,Brasil,Inadequado,880877.57,499719.87,-381157.7,-43.27,10.33,5.86
+Pais,Brasil,Marginal,871682.77,3060060.94,2188378.16,251.05,10.23,35.9
+Pais,Brasil,Adequado,1646574.64,2316718.11,670143.47,40.7,19.32,27.18
+Pais,Brasil,Ótimo,5124670.97,2647307.03,-2477363.94,-48.34,60.12,31.06
+Pais,Chile,Inadequado,738193.92,736748.65,-1445.27,-0.2,100.0,99.8
+Pais,Chile,Marginal,0.0,1445.27,1445.27,,0.0,0.2
+Pais,Chile,Adequado,0.0,0.0,0.0,,0.0,0.0
+Pais,Chile,Ótimo,0.0,0.0,0.0,,0.0,0.0
+Pais,Colômbia,Inadequado,868237.85,616843.96,-251393.89,-28.95,75.93,53.95
+Pais,Colômbia,Marginal,79755.88,351201.53,271445.65,340.35,6.98,30.72
+Pais,Colômbia,Adequado,43004.8,63775.16,20770.35,48.3,3.76,5.58
+Pais,Colômbia,Ótimo,152419.4,111597.29,-40822.11,-26.78,13.33,9.76
+Pais,Equador,Inadequado,157240.13,147952.6,-9287.53,-5.91,63.22,59.48
+Pais,Equador,Marginal,15829.4,14795.94,-1033.45,-6.53,6.36,5.95
+Pais,Equador,Adequado,18576.34,20983.74,2407.4,12.96,7.47,8.44
+Pais,Equador,Ótimo,57076.78,64990.37,7913.58,13.86,22.95,26.13
+Pais,Guiana,Inadequado,20196.71,35619.69,15422.98,76.36,9.47,16.7
+Pais,Guiana,Marginal,21214.95,40397.57,19182.62,90.42,9.95,18.94
+Pais,Guiana,Adequado,43510.64,83470.85,39960.21,91.84,20.4,39.14
+Pais,Guiana,Ótimo,128333.16,53767.35,-74565.81,-58.1,60.18,25.21
+Pais,Paraguai,Inadequado,10313.79,7428.0,-2885.8,-27.98,2.58,1.86
+Pais,Paraguai,Marginal,30699.2,93876.28,63177.08,205.79,7.68,23.48
+Pais,Paraguai,Adequado,23257.02,68250.71,44993.69,193.46,5.82,17.07
+Pais,Paraguai,Ótimo,335596.99,230312.02,-105284.96,-31.37,83.93,57.6
+Pais,Peru,Inadequado,726623.93,569138.65,-157485.28,-21.67,55.9,43.79
+Pais,Peru,Marginal,75003.7,290460.59,215456.9,287.26,5.77,22.35
+Pais,Peru,Adequado,93808.42,273842.23,180033.81,191.92,7.22,21.07
+Pais,Peru,Ótimo,404320.33,166314.9,-238005.43,-58.87,31.11,12.8
+Pais,Suriname,Inadequado,67643.31,88550.0,20906.69,30.91,46.26,60.55
+Pais,Suriname,Marginal,17516.06,22330.45,4814.39,27.49,11.98,15.27
+Pais,Suriname,Adequado,40841.93,33983.05,-6858.88,-16.79,27.93,23.24
+Pais,Suriname,Ótimo,20231.96,1369.77,-18862.2,-93.23,13.84,0.94
+Pais,Uruguai,Inadequado,178487.07,123334.77,-55152.3,-30.9,100.0,69.1
+Pais,Uruguai,Marginal,0.0,14562.57,14562.57,,0.0,8.16
+Pais,Uruguai,Adequado,0.0,14045.04,14045.04,,0.0,7.87
+Pais,Uruguai,Ótimo,0.0,26544.69,26544.69,,0.0,14.87
+Pais,Venezuela,Inadequado,305137.63,139063.43,-166074.19,-54.43,33.29,15.17
+Pais,Venezuela,Marginal,79314.09,329738.7,250424.61,315.74,8.65,35.98
+Pais,Venezuela,Adequado,106148.58,128469.22,22320.64,21.03,11.58,14.02
+Pais,Venezuela,Ótimo,425953.74,319282.68,-106671.05,-25.04,46.47,34.84

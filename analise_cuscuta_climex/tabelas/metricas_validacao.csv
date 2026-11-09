@@ -1,0 +1,33 @@
+grupo,metrica,valor,obs
+calibracao,sensibilidade_EI>0,1.0,120/120 registros; IC95% Wilson 0.969–1.000
+calibracao,sensibilidade_EI>0_filtrada,1.0,86/86 células 10'; IC95% Wilson 0.957–1.000
+validacao,sensibilidade_EI>0,0.875,7/8 registros; IC95% Wilson 0.529–0.978
+validacao,sensibilidade_EI>0_filtrada,0.875,7/8 células 10'; IC95% Wilson 0.529–0.978
+todas,n_celulas_presenca,94.0,1 registro por célula de 10'
+aleatorio,AUC,0.7431,"10000 pontos de fundo, ponderado por cos(lat)"
+aleatorio,TSS_EI>0,0.3681,limiar EI > 0
+aleatorio,TSS_max,0.4145,limiar EI > 26.5
+aleatorio,especificidade_EI>0,0.3787,
+aleatorio,especificidade_EI>5,0.4135,
+aleatorio,especificidade_EI>10,0.4581,
+aleatorio,especificidade_EI>20,0.5761,
+alvo_grupo,AUC,0.6685,142 pontos de fundo (11 outras espécies de Cuscuta)
+alvo_grupo,TSS_EI>0,0.3837,limiar EI > 0
+alvo_grupo,TSS_max,0.3837,limiar EI > 0.0
+alvo_grupo,especificidade_EI>0,0.3944,
+alvo_grupo,especificidade_EI>5,0.3944,
+alvo_grupo,especificidade_EI>10,0.4296,
+alvo_grupo,especificidade_EI>20,0.5211,
+todas,Boyce_continuo,0.3622,"janela 10% da amplitude de EI, 101 janelas"
+todas,sensibilidade_EI>0,0.9894,
+todas,prevalencia_EI>0,0.6186,fração da área da América do Sul
+todas,sens_menos_prev_EI>0,0.3708,ganho sobre modelo nulo (CxIC)
+todas,sensibilidade_EI>5,0.9574,
+todas,prevalencia_EI>5,0.5882,fração da área da América do Sul
+todas,sens_menos_prev_EI>5,0.3693,ganho sobre modelo nulo (CxIC)
+todas,sensibilidade_EI>10,0.9255,
+todas,prevalencia_EI>10,0.5461,fração da área da América do Sul
+todas,sens_menos_prev_EI>10,0.3794,ganho sobre modelo nulo (CxIC)
+todas,sensibilidade_EI>20,0.8085,
+todas,prevalencia_EI>20,0.4288,fração da área da América do Sul
+todas,sens_menos_prev_EI>20,0.3797,ganho sobre modelo nulo (CxIC)
