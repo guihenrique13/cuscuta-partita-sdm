@@ -1,0 +1,4 @@
+periodo,gcm,area_EI_pos_mil_km2,area_EI_pos_com_hosp_mil_km2,reducao_EI_pos_pct,area_EI_ge10_mil_km2,area_EI_ge10_com_hosp_mil_km2,reducao_EI_ge10_pct,area_ensemble_mil_km2,area_ensemble_com_hosp_mil_km2,reducao_ensemble_pct
+atual,CliMond 1981-2010,11252.8,11188.0,0.6,9951.9,9890.2,0.6,2827.4,2827.4,0.0
+ssp245,consenso,11886.1,11519.0,3.1,9541.1,9238.7,3.2,3770.1,3767.2,0.1
+ssp585,consenso,12333.7,11662.1,5.4,9742.8,9189.9,5.7,4592.7,4554.1,0.8

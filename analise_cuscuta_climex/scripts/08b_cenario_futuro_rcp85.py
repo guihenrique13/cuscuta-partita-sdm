@@ -14,6 +14,7 @@ Usage:
 import argparse
 import importlib.util
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -90,6 +91,10 @@ def main():
         df["cl"] = mp.classe(df.EI.values)
         df["area"] = km2(lat)
         results[name] = df
+        # cópia com o nome usado pelos scripts 06, 11-16, 18 e 21
+        alias = {"current": "cm30v3", "ACCESS1-0": "access1_rcp85", "CNRM-CM5": "cnrm_rcp85"}[name]
+        tag = a.rodada.replace("_", "")
+        shutil.copyfile(cache, GRADES / f"ei_america_sul_{alias}_{tag}.csv")
         n_ok = (df.EI > 0).sum()
         print(f"{name}: {len(df)} cells, {n_ok} with EI>0 ({100*n_ok/len(df):.1f}%)")
 

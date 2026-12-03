@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / ".claude/skills/climex-model/scripts"))
+sys.path.insert(0, str(ROOT / "motor_climex"))
 
 from climate_prep import monthly_to_weekly_climate  # noqa: E402
 from climex_engine import ClimexParams, run_climex  # noqa: E402

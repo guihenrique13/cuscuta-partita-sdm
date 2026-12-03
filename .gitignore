@@ -5,14 +5,10 @@
 !/.gitignore
 !/README.md
 
-# CLIMEX engine (imported by the analysis scripts)
-!/.claude/
-/.claude/*
-!/.claude/skills/
-/.claude/skills/*
-!/.claude/skills/climex-model/
-/.claude/skills/climex-model/*
-!/.claude/skills/climex-model/scripts/
+# Código: motor CLIMEX em Python e coleta de ocorrências
+!/motor_climex/
+!/coleta_ocorrencias/
+!/requirements.txt
 
 # Analysis pipeline, data and outputs
 !/analise_cuscuta_climex/
@@ -25,6 +21,8 @@
 /analise_cuscuta_climex/figuras/_estilo_antigo/
 *_rascunho.png
 *.npz
+/analise_cuscuta_climex/tabelas/_bufo_params.json
+.~lock.*
 
 # Occurrence sources and processed data (small)
 !/data/

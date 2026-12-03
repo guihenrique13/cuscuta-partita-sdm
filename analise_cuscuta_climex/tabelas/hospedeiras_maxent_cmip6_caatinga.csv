@@ -1,0 +1,10 @@
+especie,n_celulas,beta_multiplier,auc_cv_blocos,auc_cv_dp,n_grupos_cv,auc_treino,limiar_p10,area_atual_mil_km2,area_ssp245_mil_km2,area_ssp585_mil_km2
+Zornia diphylla,120,4,0.711,0.054,4,0.763,0.2727,11772.1,9297.6,8338.0
+Calliandra depauperata,82,4,0.956,0.022,3,0.964,0.447,808.0,565.6,471.0
+Chamaecrista nictitans,851,4,0.735,0.031,4,0.77,0.2977,10213.6,6620.5,5810.1
+Chamaecrista ramosa,450,4,0.793,0.031,4,0.848,0.1924,7745.6,7545.4,7711.4
+Sida cordifolia,604,4,0.8,0.089,4,0.835,0.1593,8845.6,6875.0,6952.9
+Herissantia crispa,311,1,0.836,0.062,4,0.889,0.1108,6266.6,6105.6,6053.7
+Diodella teres,424,4,0.84,0.056,4,0.872,0.2109,6270.6,4034.1,3757.2
+Staelia aurea,35,4,0.896,0.036,3,0.929,0.4048,2169.8,1648.4,1452.8
+Tarenaya spinosa,269,4,0.752,0.07,4,0.816,0.1638,9922.9,7386.4,7454.9

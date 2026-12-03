@@ -57,7 +57,7 @@ def main():
 
     grid = None
     if args.climate_source == "climond":
-        npz = args.climond_npz or str(Path(__file__).resolve().parents[4] / "data/external/climond/cm30_1975h.npz")
+        npz = args.climond_npz or str(Path(__file__).resolve().parents[1] / "data/external/climond/cm30_1975h.npz")
         if not Path(npz).exists():
             raise SystemExit(f"CliMond cache not found: {npz}\nRun climond_export.py first, or use --climate-source openmeteo")
         grid = ClimondGrid(npz)

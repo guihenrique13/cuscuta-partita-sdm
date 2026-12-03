@@ -1,0 +1,7 @@
+especie,n_celulas,beta_multiplier,auc_cv_blocos,auc_cv_dp,n_grupos_cv,auc_treino,limiar_p10,area_atual_mil_km2,area_ssp245_mil_km2,area_ssp585_mil_km2
+Zornia diphylla,120,4,0.711,0.051,4,0.761,0.2671,11827.5,9244.7,8321.4
+Calliandra fasciculata,26,1,0.712,0.27,4,0.92,0.1072,2871.8,1978.8,1664.3
+Miconia fallax,207,4,0.808,0.038,4,0.848,0.2142,7284.1,6320.5,5995.9
+Macairea radula,335,4,0.842,0.064,4,0.917,0.2006,4098.1,3351.1,3173.7
+Lycopodiella alopecuroides,249,4,0.82,0.006,4,0.844,0.1977,7199.1,3305.5,2635.2
+Melinis minutiflora,330,4,0.795,0.039,4,0.842,0.1597,8213.8,3880.1,3214.1

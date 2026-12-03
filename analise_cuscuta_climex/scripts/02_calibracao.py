@@ -81,6 +81,8 @@ RODADAS["CU_20"] = (v(B17, SMWS=1.2, HWS=0.01, DTCS=25, DHCS=-0.0005), "Idem + f
 RODADAS["CU_21"] = (v(B17, SMWS=1.2, HWS=0.01, DTCS=25, DHCS=-0.001), "Idem, DHCS -0,001")
 RODADAS["CU_22"] = (v(B17, SMWS=1.15, HWS=0.015, DTCS=25, DHCS=-0.001), "Estresse úmido SMWS 1,15 / HWS 0,015")
 RODADAS["CU_23"] = (v(B17, SMWS=1.2, HWS=0.01, DTCS=30, DHCS=-0.001), "DTCS 30")
+RODADAS["CU_24"] = (v(RODADAS["CU_23"][0], evap_coef=0.4),
+                   "Rodada final: CU_23 com coeficiente de evapotranspiração 0,4 (base CliMond V3)")
 
 
 def metricas(ei_cal, ei_val, ei_as):

@@ -1,0 +1,16 @@
+# Versões usadas para gerar os resultados (Python 3.14).
+# Versões mais novas das mesmas bibliotecas devem funcionar; Python >= 3.10.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+elapid==1.0.4          # MaxEnt
+joblib==1.6.0
+rasterio==1.5.1        # leitura dos GeoTIFF do WorldClim (script 15)
+geopandas==1.1.4       # centróides de países (coleta_ocorrencias/00)
+shapely==2.1.2
+pyshp==3.1.6           # contornos Natural Earth nos mapas
+matplotlib==3.11.1
+openpyxl==3.1.5        # planilhas de parâmetros (scripts 04, 20)
+requests==2.34.2       # GBIF (scripts 09, 21) e WorldClim (15)
+access-parser==0.0.6   # leitura dos bancos .mm do CliMond/CLIMEX (climond_export.py, script 20)

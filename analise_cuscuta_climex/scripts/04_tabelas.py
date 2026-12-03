@@ -36,7 +36,7 @@ def classe(ei):
 
 # ---------------------------------------------------------------- testadas
 dst = BASE / "tabelas/Parameters_Tested_Cuscuta_partita.xlsx"
-shutil.copy(ROOT / "Parameters_Tested.xlsx", dst)
+shutil.copy(ROOT / "data/processed/climex_params/Parameters_Tested.xlsx", dst)
 wb = load_workbook(dst)
 ws = wb["Sheet1"]
 ws.title = "Parametros_testados"

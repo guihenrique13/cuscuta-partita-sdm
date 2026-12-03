@@ -1,0 +1,21 @@
+especie,familia,registro_hospedeira,usageKey,n_gbif_bruto,n_limpo,n_celulas_30min,observacao
+Cuscuta partita,Convolvulaceae,parasita,,136,136,83,ocorrências limpas (01_ocorrencias.py)
+Zornia diphylla,Fabaceae,Caatinga (Cruz Neto et al. 2017),5355258,231,222,120,
+Calliandra fasciculata,Fabaceae,"Campo rupestre, Diamantina-MG",2981954,229,206,26,
+Microlicia martiana,Melastomataceae,"Campo rupestre, Diamantina-MG",3860641,51,43,11,< 15 células: não modelada
+Miconia fallax,Melastomataceae,"Campo rupestre, Diamantina-MG",3866448,1142,1100,207,
+Macairea radula,Melastomataceae,"Campo rupestre, Diamantina-MG",3859212,2049,1959,335,
+Piptolepis pilosa,Asteraceae,"Campo rupestre, Diamantina-MG",11858827,15,15,1,< 15 células: não modelada
+Lycopodiella alopecuroides,Lycopodiaceae,"Campo rupestre, Diamantina-MG",2688363,796,741,249,
+Melinis minutiflora,Poaceae,"Campo rupestre, Diamantina-MG",2702503,1439,1406,330,exótica invasora (origem africana)
+Calliandra depauperata,Fabaceae,"Caatinga, PE – etiqueta de herbário (GBIF)",2981989,365,347,82,
+Chamaecrista nictitans,Fabaceae,"Caatinga, PB; Curaçao – etiqueta de herbário (GBIF)",2950302,3870,3528,851,
+Chamaecrista ramosa,Fabaceae,"Caatinga, PB – etiqueta de herbário (GBIF)",2950049,4088,3815,450,
+Sida cordifolia,Malvaceae,"Caatinga, PE – etiqueta de herbário (GBIF)",5406755,2643,2545,604,
+Herissantia crispa,Malvaceae,"Caatinga, BA – etiqueta de herbário (GBIF)",3152514,1618,1585,311,
+Diodella teres,Rubiaceae,"Caatinga, RN – etiqueta de herbário (GBIF)",8183608,1360,1305,424,
+Staelia aurea,Rubiaceae,"Caatinga, RN – etiqueta de herbário (GBIF)",2893309,90,87,35,
+Tarenaya spinosa,Cleomaceae,"Caatinga, RN – etiqueta de herbário (GBIF)",3872451,819,797,269,etiqueta: Cleome spinosa
+Stylosanthes acuminata,Fabaceae,"Cerrado, MS – etiqueta de herbário (GBIF)",3912878,1838,1637,418,
+Croton ovalifolius,Euphorbiaceae,"Falcón, Venezuela – etiqueta de herbário (GBIF)",3058656,190,185,35,
+Euploca ternata,Boraginaceae,"Falcón, Venezuela – etiqueta de herbário (GBIF)",8467440,504,488,109,etiqueta: Heliotropium ternatum
