@@ -8,10 +8,15 @@ Código, dados de ocorrência e resultados do trabalho da disciplina de Modelage
 > adequabilidade climática atual e futura da holoparasita* Cuscuta partita
 > *na América do Sul.* UFVJM. Manuscrito em preparação.
 
+<p align="center">
+  <img src="analise_cuscuta_climex/figuras/graphical_abstract_en.jpg" alt="Resumo gráfico do estudo" width="850">
+</p>
+
 ## Sumário
 
 1. [O que o projeto faz](#o-que-o-projeto-faz)
 2. [Principais resultados](#principais-resultados)
+   - [Galeria de figuras](#galeria-de-figuras)
 3. [Estrutura do repositório](#estrutura-do-repositório)
 4. [Fluxo da análise](#fluxo-da-análise)
 5. [O que cada script faz](#o-que-cada-script-faz)
@@ -71,6 +76,59 @@ nenhuma espécie do gênero. O projeto:
 
 As tabelas de origem desses números estão em `analise_cuscuta_climex/tabelas/`
 (veja o [guia de resultados](analise_cuscuta_climex/README.md)).
+
+### Galeria de figuras
+
+Figuras do artigo, geradas pelos scripts (versões em inglês com sufixo `_en` na mesma pasta).
+
+#### CLIMEX: Índice Ecoclimático no clima atual e em 2041–2060
+
+<img src="analise_cuscuta_climex/figuras/fig2_ei_sa_scenarios.png" alt="CLIMEX: Índice Ecoclimático no clima atual e em 2041–2060" width="100%">
+
+EI da rodada final `CU_24` na América do Sul: (a) clima atual (CliMond 1981–2010); (b) SSP2-4.5 e (c) SSP5-8.5, consenso de cinco GCMs do CMIP6. A barra abaixo de cada mapa mostra a proporção da área em cada classe. Círculos: 125 ocorrências de calibração; triângulos: 11 de validação independente. Script `12_figuras_artigo.py`.
+
+#### CLIMEX × ensemble no clima atual
+
+<img src="analise_cuscuta_climex/figuras/fig_comparison_current.png" alt="CLIMEX × ensemble no clima atual" width="100%">
+
+(a) Classes de EI do CLIMEX; (b) probabilidade do ensemble ponderado por TSS, com o contorno do limiar de máximo TSS (0,048). O CLIMEX funciona como envelope amplo (60 % da área com EI > 0); o ensemble concentra a adequabilidade no Nordeste, no Cerrado e no norte da Venezuela (15 % da área). Script `12_figuras_artigo.py`.
+
+#### Comparação justa: sensibilidade por proporção de área predita
+
+<img src="analise_cuscuta_climex/figuras/fig_curvas_omissao.png" alt="Comparação justa: sensibilidade por proporção de área predita" width="100%">
+
+Sensibilidade dos dois modelos em função da fração da área de estudo predita como adequada, nos registros de calibração (a) e de validação independente (b). Com a mesma área, o ensemble recupera mais registros (AUC<sub>área</sub> 0,81 contra 0,68 na validação). Os pontos marcam o limiar adotado em cada modelo. Script `14_avaliacao_comparativa.py`.
+
+#### Ensemble: adequabilidade atual e futura
+
+<img src="analise_cuscuta_climex/figuras/fig_ensemble_futuro.png" alt="Ensemble: adequabilidade atual e futura" width="100%">
+
+Probabilidade do ensemble no clima atual (a) e em 2041–2060 sob SSP2-4.5 (b) e SSP5-8.5 (c), média de cinco GCMs. A área acima do limiar passa de 15,1 % para 20,1 % e 24,5 %. Script `13_figuras_complementares.py`.
+
+#### Adequabilidade climática com presença de hospedeiras
+
+<img src="analise_cuscuta_climex/figuras/fig_hospedeiras_ei_cmip6_completo_pt.png" alt="Adequabilidade climática com presença de hospedeiras" width="100%">
+
+Células com EI ≥ 10 em que pelo menos uma hospedeira documentada é climaticamente adequada (MaxEnt), no clima atual e em 2041–2060. Exigir a hospedeira reduz pouco a área adequada (−0,6 % a −5,7 %), porque a guilda de hospedeiras é ampla. Script `21_hospedeiras_cmip6.py`.
+
+#### Outras figuras
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="analise_cuscuta_climex/figuras/fig1_ei_global.png" alt="EI global (CLIMEX)" width="100%"><br><sub>EI global (CLIMEX)</sub></td>
+    <td align="center" width="50%"><img src="analise_cuscuta_climex/figuras/fig3_stresses_sa.png" alt="Estresses de frio, calor, seca e umidade" width="100%"><br><sub>Estresses de frio, calor, seca e umidade</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="analise_cuscuta_climex/figuras/fig5_sensibilidade.png" alt="Sensibilidade dos parâmetros" width="100%"><br><sub>Sensibilidade dos parâmetros</sub></td>
+    <td align="center" width="50%"><img src="analise_cuscuta_climex/figuras/fig_ensemble_algorithms.png" alt="Algoritmos do ensemble" width="100%"><br><sub>Algoritmos do ensemble</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="analise_cuscuta_climex/figuras/fig4_gcm_agreement.png" alt="Concordância entre GCMs (CLIMEX)" width="100%"><br><sub>Concordância entre GCMs (CLIMEX)</sub></td>
+    <td align="center" width="50%"><img src="analise_cuscuta_climex/figuras/fig_mess_cmip6.png" alt="Clima sem análogo (MESS)" width="100%"><br><sub>Clima sem análogo (MESS)</sub></td>
+  </tr>
+</table>
+
+Todas as figuras e o script que gera cada uma estão no [guia de resultados](analise_cuscuta_climex/README.md).
 
 ## Estrutura do repositório
 
